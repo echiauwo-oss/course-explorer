@@ -74,7 +74,7 @@ class Course {
       Fall: 4,
     };
 
-    const parsed = this._semester.match(/^(Winter|Spring|Summer|Fall)\s+(\d{4})\$/);
+    const parsed = this._semester.match(/^(Winter|Spring|Summer|Fall)\s+(\d{4})$/);
     if (!parsed) return null;
 
     const seasonName = parsed[1];
